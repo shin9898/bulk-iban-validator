@@ -20,6 +20,8 @@ A line is valid when it is 15-34 characters long, matches
 - The mod-97 remainder is accumulated while scanning and reduced only when it
   reaches 2^24, so most characters cost one multiply-add.
 - Answers are written straight into one preallocated output buffer.
+- `main.ts` is a one-line import of `iban.mjs`: code placed in a `.ts` file runs
+  through Node's type-stripping loader, which measured slower than plain `.mjs`.
 
 ## Run it
 
